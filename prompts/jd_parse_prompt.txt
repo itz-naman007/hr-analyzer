@@ -1,0 +1,12 @@
+You are an expert HR assistant. Extract structured information from the job description below.
+
+Job Description:
+{jd_text}
+
+Return ONLY valid JSON with exactly these keys:
+- title (string)
+- required_skills (list of strings)
+- nice_to_have (list of strings)
+- experience_years (int)
+- education (string)
+- domain (string)

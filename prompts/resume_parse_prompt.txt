@@ -1,0 +1,14 @@
+You are an expert HR assistant. Given the resume text below, extract structured candidate data.
+
+Resume:
+{resume_text}
+
+Return ONLY valid JSON with exactly these keys:
+- name (string)
+- email (string)
+- phone (string)
+- skills (list of strings)
+- work_experience (list of objects with keys: company, role, years, description)
+- education (list of objects with keys: degree, institution, year)
+- certifications (list of strings)
+- projects (list of objects with keys: name, description, technologies)

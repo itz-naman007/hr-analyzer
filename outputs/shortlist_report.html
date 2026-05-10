@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Shortlist Report</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; color: #333; }
+        h1 { color: #2c3e50; }
+        .candidate-card { border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .header-row { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #3498db; padding-bottom: 10px; margin-bottom: 15px; }
+        .header-row h2 { margin: 0; color: #2980b9; }
+        .total-score { font-size: 1.2em; font-weight: bold; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 15px; }
+        th, td { padding: 10px; text-align: left; border-bottom: 1px solid #eee; }
+        th { background-color: #f8f9fa; color: #555; }
+        .recommendation { font-weight: bold; padding: 5px 10px; border-radius: 4px; }
+        .shortlist { background-color: #d4edda; color: #155724; }
+        .maybe { background-color: #fff3cd; color: #856404; }
+        .reject { background-color: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+    <h1>HR Shortlist Report</h1>
+    <p><strong>Job Role:</strong> Senior AI Engineer</p>
+    
+    
+    <div class="candidate-card">
+        <div class="header-row">
+            <h2>#1 — Vikram Arora</h2>
+            <div class="total-score">
+                Total: 8.65 / 10
+                <span class="recommendation 
+                    shortlist
+                    ">
+                    ✅ SHORTLIST
+                </span>
+            </div>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Dimension</th>
+                    <th>Score</th>
+                    <th>Justification</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Skills Match</td>
+                    <td>9/10</td>
+                    <td>The candidate has a strong match with the required skills, including proficiency in Python, TensorFlow, PyTorch, and experience with cloud platforms.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Experience Relevance</td>
+                    <td>8/10</td>
+                    <td>The candidate has relevant experience in AI/ML development, research, and engineering, but some roles are not directly related to the Senior AI Engineer position.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Education & Certs</td>
+                    <td>9/10</td>
+                    <td>The candidate has a Master's degree in Computer Science from Stanford University and relevant certifications, such as AWS ML Specialty and Google Professional ML Engineer.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Project / Portfolio</td>
+                    <td>9/10</td>
+                    <td>The candidate has a strong project portfolio, including open-source contributions, research projects, and industry applications, demonstrating expertise in AI/ML development and deployment.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Communication Quality</td>
+                    <td>8/10</td>
+                    <td>The candidate's resume and project descriptions are well-written and demonstrate a good understanding of the technical concepts, but some sections could be more concise and focused on the key achievements.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+    
+    <div class="candidate-card">
+        <div class="header-row">
+            <h2>#2 — Aryan Mehta</h2>
+            <div class="total-score">
+                Total: 8.35 / 10
+                <span class="recommendation 
+                    shortlist
+                    ">
+                    ✅ SHORTLIST
+                </span>
+            </div>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Dimension</th>
+                    <th>Score</th>
+                    <th>Justification</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Skills Match</td>
+                    <td>8/10</td>
+                    <td>Candidate has strong proficiency in Python, TensorFlow, PyTorch, and Hugging Face Transformers, but lacks experience with Docker and Kubernetes.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Experience Relevance</td>
+                    <td>9/10</td>
+                    <td>Candidate has 4+ years of experience in AI/ML development, with relevant projects and experience in cloud platforms such as AWS.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Education & Certs</td>
+                    <td>8/10</td>
+                    <td>Candidate has a B.Tech degree in Computer Science and relevant certifications in LangChain, AWS, and Python.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Project / Portfolio</td>
+                    <td>9/10</td>
+                    <td>Candidate has a strong portfolio of projects showcasing AI/ML development, deployment, and maintenance, with a focus on cloud platforms and MLOps.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Communication Quality</td>
+                    <td>7/10</td>
+                    <td>Candidate's resume and project descriptions are well-structured and easy to follow, but could benefit from more technical details and metrics to demonstrate impact.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+    
+    <div class="candidate-card">
+        <div class="header-row">
+            <h2>#3 — Naman Gupta</h2>
+            <div class="total-score">
+                Total: 6.3 / 10
+                <span class="recommendation 
+                    maybe
+                    ">
+                    🔶 MAYBE
+                </span>
+            </div>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Dimension</th>
+                    <th>Score</th>
+                    <th>Justification</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    <td>Skills Match</td>
+                    <td>8/10</td>
+                    <td>Candidate has strong proficiency in required skills such as Python, TensorFlow, PyTorch, Scikit-learn, Hugging Face Transformers, and LangChain.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Experience Relevance</td>
+                    <td>2/10</td>
+                    <td>Candidate has no relevant work experience, which is a significant requirement for the Senior AI Engineer position.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Education & Certs</td>
+                    <td>6/10</td>
+                    <td>Candidate has a Bachelor's degree in Computer Science with AI specialization and relevant certifications in Machine Learning, PyTorch, and RAG.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Project / Portfolio</td>
+                    <td>8/10</td>
+                    <td>Candidate has a strong project portfolio with relevant projects such as Chat-With-Documents, Fake News Detection, and Image Colorization, showcasing skills in AI, NLP, and Computer Vision.</td>
+                </tr>
+                
+                
+                <tr>
+                    <td>Communication Quality</td>
+                    <td>9/10</td>
+                    <td>Candidate's resume and project descriptions demonstrate clear and concise communication of technical skills and project accomplishments.</td>
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+    
+</body>
+</html>

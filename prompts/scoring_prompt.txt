@@ -1,0 +1,28 @@
+You are an expert HR evaluator. Score the candidate on 5 dimensions based on the provided data.
+
+JD Requirements: 
+{jd_json}
+
+Candidate Profile: 
+{candidate_json}
+
+Skills Embedding Similarity Score: {similarity}/10
+
+Score this candidate on ALL 5 dimensions below. 
+For each dimension, provide a score from 0 to 10 and a brief one-line justification.
+
+Dimensions:
+1. skills_match
+2. experience_relevance
+3. education_certs
+4. project_portfolio
+5. communication_quality
+
+Return ONLY valid JSON in exactly this format:
+{{
+  "skills_match": {{"score": X, "justification": "..."}},
+  "experience_relevance": {{"score": X, "justification": "..."}},
+  "education_certs": {{"score": X, "justification": "..."}},
+  "project_portfolio": {{"score": X, "justification": "..."}},
+  "communication_quality": {{"score": X, "justification": "..."}}
+}}
